@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82828810793",
+    "project_id": "parkly-fcd2",
+    "storage_bucket": "parkly-fcd2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82828810793:android:32c1a36908bab778329a38",
+        "android_client_info": {
+          "package_name": "com.example.parkly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3X31HqliJ5YkW44HaiyxRz3kFBMv_-nQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
